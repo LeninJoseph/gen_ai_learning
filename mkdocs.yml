@@ -1,4 +1,4 @@
-site_name: My Documentation
+site_name: Gen AI
 site_description: A simple documentation site
 site_url: https://example.com
 
@@ -29,6 +29,8 @@ nav:
   - Home: index.md
   - Core Concepts:
       - Transfer Learning: core_concepts/transfer_learning.md
+      - Feature Extraction: core_concepts/feature_extraction.md
+      - Fine-Tuning: core_concepts/fine_tuning.md
 
 plugins:
   - search
