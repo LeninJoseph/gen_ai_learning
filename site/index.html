@@ -1,0 +1,946 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="A simple documentation site">
+      
+      
+      
+        <link rel="canonical" href="https://example.com/">
+      
+      
+      
+        <link rel="next" href="core_concepts/transfer_learning/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+    
+    
+      
+        <title>My Documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/themes/prism.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="orange">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#generative-ai" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="." title="My Documentation" class="md-header__button md-logo" aria-label="My Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            My Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Home
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="orange"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="teal" data-md-color-accent="orange"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+    
+  
+  
+    <li class="md-tabs__item md-tabs__item--active">
+      <a href="." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="core_concepts/transfer_learning/" class="md-tabs__link">
+          
+  
+  
+  Core Concepts
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="getting-started.md" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Getting Started
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="docs.md" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Documentation
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="about.md" class="md-tabs__link">
+        
+  
+  
+    
+  
+  About
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--lifted md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="." title="My Documentation" class="md-nav__button md-logo" aria-label="My Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    My Documentation
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="." class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#introduction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Introduction
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-concepts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Concepts
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Key Concepts">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-types-of-generative-models" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Types of Generative Models
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-applications" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Applications
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#challenges" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Challenges
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#conclusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Conclusion
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#further-reading" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Further Reading
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Core Concepts
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Core Concepts
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="core_concepts/transfer_learning/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Transfer Learning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="getting-started.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Started
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="docs.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Documentation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="about.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="generative-ai">Generative AI</h1>
+<h2 id="introduction">Introduction</h2>
+<p>Generative AI refers to algorithms that can generate new content, including text, images, audio, and more, based on the data they have been trained on. This technology has gained significant attention due to its applications in various fields, including art, music, and natural language processing.</p>
+<h2 id="key-concepts">Key Concepts</h2>
+<h3 id="1-types-of-generative-models">1. Types of Generative Models</h3>
+<ul>
+<li><strong>Generative Adversarial Networks (GANs)</strong>: Consist of two neural networks, a generator and a discriminator, that compete against each other to produce realistic data.</li>
+<li><strong>Variational Autoencoders (VAEs)</strong>: Encode input data into a latent space and then decode it back to generate new data.</li>
+<li><strong>Transformers</strong>: Used in natural language processing, these models can generate coherent and contextually relevant text.</li>
+</ul>
+<h3 id="2-applications">2. Applications</h3>
+<ul>
+<li><strong>Art and Design</strong>: Generating artwork, designs, and even fashion.</li>
+<li><strong>Content Creation</strong>: Writing articles, stories, and scripts.</li>
+<li><strong>Music Generation</strong>: Composing original music tracks.</li>
+<li><strong>Gaming</strong>: Creating dynamic environments and characters.</li>
+</ul>
+<h2 id="challenges">Challenges</h2>
+<ul>
+<li><strong>Ethical Concerns</strong>: Issues related to copyright, misinformation, and the potential for misuse.</li>
+<li><strong>Quality Control</strong>: Ensuring the generated content meets quality standards and is free from biases.</li>
+</ul>
+<h2 id="conclusion">Conclusion</h2>
+<p>Generative AI is a rapidly evolving field with the potential to transform how we create and interact with digital content. As technology advances, it is crucial to address the ethical implications and ensure responsible use.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="https://www.deeplearningbook.org/">Deep Learning</a></li>
+<li><a href="https://arxiv.org/abs/1406.2661">Generative Adversarial Networks</a></li>
+</ul>
+<h1 id="gen-ai-roadmap">Gen AI Roadmap</h1>
+<h2 id="foundations">Foundations</h2>
+<h2 id="transfer-learning">Transfer Learning</h2>
+<h3 id="transfer-learning-concepts">Transfer Learning Concepts</h3>
+<ul>
+<li>What is transfer learning</li>
+<li>Why transfer learning is needed</li>
+<li>Feature extraction vs fine-tuning</li>
+<li>Frozen vs trainable layers</li>
+<li>Domain adaptation</li>
+</ul>
+<h3 id="transfer-architectures">Transfer Architectures</h3>
+<ul>
+<li>CNN-based transfer learning</li>
+<li>Transformer-based transfer learning</li>
+</ul>
+<h2 id="encoderdecoder-architectures">Encoder–Decoder Architectures</h2>
+<h3 id="sequence-to-sequence-models">Sequence-to-Sequence Models</h3>
+<ul>
+<li>Encoder role</li>
+<li>Decoder role</li>
+<li>Input representation</li>
+<li>Output generation</li>
+</ul>
+<h3 id="attention-mechanisms">Attention Mechanisms</h3>
+<ul>
+<li>Self-attention</li>
+<li>Cross-attention</li>
+<li>Query, Key, Value</li>
+<li>Positional encoding</li>
+</ul>
+<h3 id="architecture-variants">Architecture Variants</h3>
+<ul>
+<li>Encoder-only models (BERT)</li>
+<li>Decoder-only models (GPT)</li>
+<li>Encoder–decoder models (T5)</li>
+</ul>
+<h2 id="large-language-models-llms">Large Language Models (LLMs)</h2>
+<h3 id="llm-fundamentals">LLM Fundamentals</h3>
+<ul>
+<li>What is an LLM</li>
+<li>How LLMs are trained</li>
+<li>Next-token prediction</li>
+<li>Pretraining vs fine-tuning</li>
+</ul>
+<h3 id="model-understanding-framework">Model Understanding Framework</h3>
+<ul>
+<li>What the model is</li>
+<li>What the model can do</li>
+<li>What the model cannot do</li>
+</ul>
+<h3 id="gpt-model-evolution">GPT Model Evolution</h3>
+<ul>
+<li>GPT-3</li>
+<li>GPT-4</li>
+<li>GPT-5</li>
+</ul>
+<h3 id="other-important-models">Other Important Models</h3>
+<ul>
+<li>BERT</li>
+<li>T5</li>
+<li>LLaMA</li>
+<li>Mistral</li>
+<li>Claude</li>
+<li>Gemini</li>
+</ul>
+<h2 id="agentic-ai">Agentic AI</h2>
+<h3 id="agentic-ai-concepts">Agentic AI Concepts</h3>
+<ul>
+<li>Planning</li>
+<li>Decision making</li>
+<li>Tool usage</li>
+<li>Self-reflection</li>
+</ul>
+<h3 id="langchain-framework">LangChain Framework</h3>
+<ul>
+<li>Chains</li>
+<li>Tools</li>
+<li>Agents</li>
+<li>Memory</li>
+<li>Runnables</li>
+</ul>
+<h3 id="callback-techniques">Callback Techniques</h3>
+<ul>
+<li>Logging</li>
+<li>Monitoring</li>
+<li>Token usage tracking</li>
+<li>Latency tracking</li>
+</ul>
+<h3 id="vector-databases-rag">Vector Databases &amp; RAG</h3>
+<ul>
+<li>Embeddings</li>
+<li>Similarity search</li>
+<li>Qdrant</li>
+<li>Retrieval-Augmented Generation (RAG)</li>
+</ul>
+<h3 id="alignment-feedback-learning">Alignment &amp; Feedback Learning</h3>
+<ul>
+<li>Reinforcement Learning from Human Feedback (RLHF)</li>
+<li>Reinforcement Learning with Generative Feedback (RLGF)</li>
+<li>Reward models</li>
+<li>Preference optimization</li>
+</ul>
+<h3 id="responsible-ai">Responsible AI</h3>
+<ul>
+<li>Bias and fairness</li>
+<li>Hallucination mitigation</li>
+<li>Safety constraints</li>
+<li>Privacy and data security</li>
+<li>Explainability</li>
+</ul>
+<h2 id="fine-tuning-llms-second-level">Fine-Tuning LLMs (Second-Level)</h2>
+<h3 id="small-llms">Small LLMs</h3>
+<ul>
+<li>LLaMA 7B</li>
+<li>Mistral 7B</li>
+<li>Phi models</li>
+</ul>
+<h3 id="weight-matrix-fundamentals">Weight Matrix Fundamentals</h3>
+<ul>
+<li>Understanding weight matrices</li>
+<li>Full fine-tuning limitations</li>
+<li>Catastrophic forgetting</li>
+</ul>
+<h3 id="parameter-efficient-fine-tuning-peft">Parameter-Efficient Fine-Tuning (PEFT)</h3>
+<ul>
+<li>Why PEFT is needed</li>
+<li>Adapter-based fine-tuning</li>
+</ul>
+<h3 id="lora">LoRA</h3>
+<ul>
+<li>Low-rank adaptation</li>
+<li>Training limited parameters</li>
+<li>Use cases for LoRA</li>
+</ul>
+<h3 id="qlora">QLoRA</h3>
+<ul>
+<li>Quantization concepts</li>
+<li>Memory-efficient fine-tuning</li>
+<li>Training on limited hardware</li>
+</ul>
+<h2 id="end-to-end-llm-systems">End-to-End LLM Systems</h2>
+<h3 id="system-architecture">System Architecture</h3>
+<ul>
+<li>API layer</li>
+<li>LLM inference layer</li>
+<li>Vector database layer</li>
+<li>Tool and agent layer</li>
+</ul>
+<h3 id="production-capabilities">Production Capabilities</h3>
+<ul>
+<li>RAG-based chatbots</li>
+<li>Agentic workflow systems</li>
+<li>Domain-specific fine-tuned LLMs</li>
+<li>Monitoring and evaluation pipelines</li>
+</ul>
+<h2 id="target-roles">Target Roles</h2>
+<h3 id="career-outcomes">Career Outcomes</h3>
+<ul>
+<li>LLM Engineer</li>
+<li>Machine Learning Engineer</li>
+<li>Agentic AI Developer</li>
+<li>AI Architect</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.tabs", "navigation.sections", "toc.integrate"], "search": "assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/prism.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-javascript.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-jsx.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-python.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-node.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-sql.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-c.min.js"></script>
+      
+    
+  </body>
+</html>

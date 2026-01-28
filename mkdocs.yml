@@ -1,0 +1,46 @@
+site_name: My Documentation
+site_description: A simple documentation site
+site_url: https://example.com
+
+theme:
+  name: material
+  palette:
+    # Palette toggle for light mode
+    - scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+      primary: teal
+      accent: orange
+
+    # Palette toggle for dark mode
+    - scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+      primary: teal
+      accent: orange
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - toc.integrate
+
+nav:
+  - Home: index.md
+  - Core Concepts:
+      - Transfer Learning: core_concepts/transfer_learning.md
+
+plugins:
+  - search
+
+extra_css:
+  - https://cdn.jsdelivr.net/npm/prismjs@1.29.0/themes/prism.css
+
+extra_javascript:
+  - https://cdn.jsdelivr.net/npm/prismjs@1.29.0/prism.js
+  - https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-javascript.min.js
+  - https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-jsx.min.js
+  - https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-python.min.js
+  - https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-node.min.js
+  - https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-sql.min.js
+  - https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-c.min.js
